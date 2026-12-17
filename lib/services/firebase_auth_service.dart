@@ -3,11 +3,13 @@ import 'package:firebase_auth/firebase_auth.dart';
 import '../contract/services.dart';
 
 class FirebaseAuthService implements AuthService{
-  FirebaseAuth _auth = FirebaseAuth.instance;
+  late FirebaseAuth _auth;
 
   FirebaseAuthService({FirebaseAuth? auth}) { // incase we send through constructor we use that one
     if (auth != null) {
       _auth = auth;
+    } else {
+      _auth = FirebaseAuth.instance;
     }
   }
 
