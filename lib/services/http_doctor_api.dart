@@ -7,7 +7,7 @@ import '../models/doctor.dart';
 class HttpDoctorApi implements DoctorApi{
   late Client _client;
 
-  HttpDoctorApi({Client? client}) { // if we pass it through constructor we use that one
+  HttpDoctorApi(Client? client) { // if we pass it through constructor we use that one
     if (client!= null) {
       _client = client;
     } else {
