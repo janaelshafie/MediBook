@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1061395157966",
+    "project_id": "medibook-123",
+    "storage_bucket": "medibook-123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061395157966:android:ca7c2e746cd4f2a509119f",
+        "android_client_info": {
+          "package_name": "com.example.medibook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4TpypBJQQuqQBqdBTW6VR6vX5Udl-9o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
