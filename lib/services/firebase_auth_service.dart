@@ -5,7 +5,7 @@ import '../contract/services.dart';
 class FirebaseAuthService implements AuthService{
   late FirebaseAuth _auth;
 
-  FirebaseAuthService(FirebaseAuth? auth) { // incase we send through constructor we use that one
+  FirebaseAuthService({FirebaseAuth? auth}) { // incase we send through constructor we use that one
     if (auth != null) {
       _auth = auth;
     } else {
