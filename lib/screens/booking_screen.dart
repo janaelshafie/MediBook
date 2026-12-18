@@ -83,11 +83,11 @@ class _BookingScreenState extends State<BookingScreen> {
       phone: _phone.text.trim(), 
       date: _date.text, 
       time: _time.text, 
-      userEmail: ServiceScope.of(context).auth.currentEmail?? ''));
+      userEmail: services.auth.currentEmail?? ''));
 
       if (!mounted) return;
 
-      messenger.showSnackBar(const SnackBar(content: Text("Booking Saved")));
+      messenger.showSnackBar(const SnackBar(content: Text("Booking saved")));
       navigator.pushReplacement(
         MaterialPageRoute(builder: (_) => AppointmentsScreen())
       );

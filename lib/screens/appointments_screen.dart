@@ -65,8 +65,7 @@ class _AppointmentsScreenState extends State<AppointmentsScreen> {
       body = const Center(child: CircularProgressIndicator());
     } else if (items.isEmpty) {
       body = const Center(
-        key: K.emptyAppointments,
-        child: Text('No bookings yet.', style: secondaryStyle),
+        child: Text('No bookings yet.', key: K.emptyAppointments, style: secondaryStyle),
         );
     } else {
       body = ListView(

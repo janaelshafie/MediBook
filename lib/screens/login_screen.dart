@@ -20,6 +20,7 @@ class _LoginScreenState extends State<LoginScreen> {
   final _pass = TextEditingController();
   String? _error;
   bool _busy = false;
+  bool _alreadySignedIn = false;
 
   void _openDoctors() {
     Navigator.of(context).pushReplacement(
@@ -54,6 +55,10 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   void initState() {
     super.initState();
+    if (ServiceScope.of(context).auth.currentEmail != null) {
+      _alreadySignedIn = true;
+    }
+
   }
 
   @override
@@ -65,11 +70,10 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-
-    if (ServiceScope.of(context).auth.currentEmail != null) {
+    if (_alreadySignedIn) {
       return const DoctorsScreen();
     }
-
+  
     return Scaffold(
       body: SafeArea(
         child: SingleChildScrollView(
@@ -100,13 +104,13 @@ class _LoginScreenState extends State<LoginScreen> {
               ElevatedButton(
                 key: K.signIn,
               onPressed: _busy ? null : () => _submit(reg: false), 
-              child: const Text("Sign In")
+              child: const Text("Sign in")
               ),
               const SizedBox(height: 14),
               OutlinedButton(
                 key: K.register,
                 onPressed: _busy ? null : () => _submit(reg: true),
-                child: const Text("Create Account")
+                child: const Text("Create account")
               ),
               if (_error != null) const SizedBox(height: 14),
               if (_error != null)
