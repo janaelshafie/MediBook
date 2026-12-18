@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:medibook/contract/service_scope.dart';
 import 'package:medibook/screens/appointments_screen.dart';
-import 'package:medibook/screens/booking_screen.dart';
 import 'package:medibook/screens/doctor_card.dart';
 import 'package:medibook/screens/login_screen.dart';
 import 'package:medibook/theme.dart';

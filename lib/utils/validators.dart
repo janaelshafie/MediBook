@@ -24,14 +24,14 @@ String? validatePhone(String? value) {
 
 String? validateDate(String? value) {
   if(value == null || value.trim().isEmpty) {
-    return 'Please choose a date';
+    return 'Choose a date';
   }
   return null;
 }
 
 String? validateTime(String? value) {
   if(value == null || value.trim().isEmpty) {
-    return 'Please choose a time';
+    return 'Choose a time';
   }
   return null;
 }

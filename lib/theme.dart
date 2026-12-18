@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 const pColor = Color(0xFF00897B);
 const bColor = Color(0xFFF5F5F5);
+const tColor = Color.fromARGB(255, 220, 241, 240);
 
 const nameStyle = TextStyle(fontSize: 16, fontWeight: FontWeight.bold);
 const secondaryStyle = TextStyle(fontSize: 14, color: Color(0xFF757575));

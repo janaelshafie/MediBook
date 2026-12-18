@@ -20,7 +20,6 @@ class _LoginScreenState extends State<LoginScreen> {
   final _pass = TextEditingController();
   String? _error;
   bool _busy = false;
-  bool _alreadySignedIn = false;
 
   void _openDoctors() {
     Navigator.of(context).pushReplacement(
@@ -55,9 +54,6 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   void initState() {
     super.initState();
-    if(ServiceScope.of(context).auth.currentEmail != null) { // if another user was signed in we keep them signed in so they auto-login
-      _alreadySignedIn = true;
-    }
   }
 
   @override
@@ -70,7 +66,7 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   Widget build(BuildContext context) {
 
-    if(_alreadySignedIn) { //we go to the screen immediately (auto login)
+    if (ServiceScope.of(context).auth.currentEmail != null) {
       return const DoctorsScreen();
     }
 
