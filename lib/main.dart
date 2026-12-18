@@ -1,3 +1,6 @@
+// I, Jana Hany Mohamed AbdelFattah Elshafie (22P0235), did this exam alone, without help from other students,
+// and used AI only as allowed in section 8.1 and declared in my AI chat history.
+
 import 'package:flutter/widgets.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:medibook/app.dart';
